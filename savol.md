@@ -60,6 +60,7 @@ class DBManager:
             raise
 
         if self.conn:
+            
             self.conn.          # muvaffaqiyatda commit
             self.conn.close()
 ```

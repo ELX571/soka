@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+
+venv/
+.venv/
+
+.idea/workspace.xml
+
+*.sqlite3
+db/*.sqlite3
